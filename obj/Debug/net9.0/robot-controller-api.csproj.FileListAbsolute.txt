@@ -1,0 +1,176 @@
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\bin\Debug\net9.0\appsettings.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\bin\Debug\net9.0\robot-controller-api.staticwebassets.endpoints.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\bin\Debug\net9.0\robot-controller-api.exe
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\bin\Debug\net9.0\robot-controller-api.deps.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\bin\Debug\net9.0\robot-controller-api.runtimeconfig.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\bin\Debug\net9.0\robot-controller-api.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\bin\Debug\net9.0\robot-controller-api.pdb
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\robot-controller-api.csproj.AssemblyReference.cache
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\robot-controller-api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\robot-controller-api.AssemblyInfoInputs.cache
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\robot-controller-api.AssemblyInfo.cs
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\robot-controller-api.csproj.CoreCompileInputs.cache
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\robot-controller-api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\robot-controller-api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\scopedcss\bundle\robot-controller-api.styles.css
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\staticwebassets\msbuild.robot-controller-api.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\staticwebassets\msbuild.robot-controller-api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\staticwebassets\msbuild.build.robot-controller-api.props
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.robot-controller-api.props
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.robot-controller-api.props
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\robot-co.046F2A72.Up2Date
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\robot-controller-api.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\refint\robot-controller-api.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\robot-controller-api.pdb
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\robot-controller-api.genruntimeconfig.cache
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\3.1P - Full API\robot-controller-api\obj\Debug\net9.0\ref\robot-controller-api.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\bin\Debug\net9.0\appsettings.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\bin\Debug\net9.0\robot-controller-api.staticwebassets.endpoints.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\bin\Debug\net9.0\robot-controller-api.exe
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\bin\Debug\net9.0\robot-controller-api.deps.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\bin\Debug\net9.0\robot-controller-api.runtimeconfig.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\bin\Debug\net9.0\robot-controller-api.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\bin\Debug\net9.0\robot-controller-api.pdb
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\bin\Debug\net9.0\FastMember.Signed.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\bin\Debug\net9.0\Npgsql.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\robot-controller-api.csproj.AssemblyReference.cache
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\robot-controller-api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\robot-controller-api.AssemblyInfoInputs.cache
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\robot-controller-api.AssemblyInfo.cs
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\robot-controller-api.csproj.CoreCompileInputs.cache
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\robot-controller-api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\robot-controller-api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\scopedcss\bundle\robot-controller-api.styles.css
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\staticwebassets\msbuild.robot-controller-api.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\staticwebassets\msbuild.robot-controller-api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\staticwebassets\msbuild.build.robot-controller-api.props
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.robot-controller-api.props
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.robot-controller-api.props
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\robot-co.046F2A72.Up2Date
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\robot-controller-api.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\refint\robot-controller-api.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\robot-controller-api.pdb
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\robot-controller-api.genruntimeconfig.cache
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\4.2C\robot-controller-api\obj\Debug\net9.0\ref\robot-controller-api.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\bin\Debug\net9.0\appsettings.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\bin\Debug\net9.0\robot-controller-api.staticwebassets.runtime.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\bin\Debug\net9.0\robot-controller-api.staticwebassets.endpoints.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\bin\Debug\net9.0\robot-controller-api.exe
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\bin\Debug\net9.0\robot-controller-api.deps.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\bin\Debug\net9.0\robot-controller-api.runtimeconfig.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\bin\Debug\net9.0\robot-controller-api.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\bin\Debug\net9.0\robot-controller-api.pdb
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\bin\Debug\net9.0\robot-controller-api.xml
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\bin\Debug\net9.0\FastMember.Signed.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\bin\Debug\net9.0\Npgsql.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.csproj.AssemblyReference.cache
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.AssemblyInfoInputs.cache
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.AssemblyInfo.cs
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.csproj.CoreCompileInputs.cache
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\scopedcss\bundle\robot-controller-api.styles.css
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\compressed\4xb1xppl21-0dt8s28e9b.gz
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\compressed\w8sbmz8j69-n2v1xeq61i.gz
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\compressed\1xnf00kfv0-y354m41174.gz
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\compressed\4fkwsjwy1r-ztoq639vv3.gz
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\compressed\pv0v2z3saw-k0kuzhetng.gz
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\compressed\a767vyovza-voqtbgdh21.gz
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\compressed\g6chrs639z-ayv4w6a1cl.gz
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\compressed\jt2101kzy8-koyquwyjkb.gz
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\staticwebassets\msbuild.robot-controller-api.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\staticwebassets\msbuild.robot-controller-api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\staticwebassets\msbuild.build.robot-controller-api.props
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.robot-controller-api.props
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.robot-controller-api.props
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\robot-co.046F2A72.Up2Date
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\refint\robot-controller-api.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.xml
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.pdb
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.genruntimeconfig.cache
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\ref\robot-controller-api.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\5.1P\robot-controller-api\obj\Debug\net9.0\compressed\0vpyw05fse-d6pks7i3sa.gz
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\appsettings.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\robot-controller-api.staticwebassets.endpoints.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\swagger.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\robot-controller-api.staticwebassets.runtime.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\robot-controller-api.exe
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\robot-controller-api.deps.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\robot-controller-api.runtimeconfig.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\robot-controller-api.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\robot-controller-api.pdb
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\robot-controller-api.xml
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\FastMember.Signed.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\Npgsql.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.csproj.AssemblyReference.cache
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.AssemblyInfoInputs.cache
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.AssemblyInfo.cs
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.csproj.CoreCompileInputs.cache
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\scopedcss\bundle\robot-controller-api.styles.css
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\compressed\0vpyw05fse-d6pks7i3sa.gz
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\compressed\4xb1xppl21-0dt8s28e9b.gz
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\compressed\w8sbmz8j69-n2v1xeq61i.gz
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\compressed\1xnf00kfv0-y354m41174.gz
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\compressed\4fkwsjwy1r-ztoq639vv3.gz
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\compressed\pv0v2z3saw-k0kuzhetng.gz
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\compressed\a767vyovza-voqtbgdh21.gz
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\compressed\g6chrs639z-ayv4w6a1cl.gz
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\compressed\jt2101kzy8-koyquwyjkb.gz
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\staticwebassets\msbuild.robot-controller-api.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\staticwebassets\msbuild.robot-controller-api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\staticwebassets\msbuild.build.robot-controller-api.props
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.robot-controller-api.props
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.robot-controller-api.props
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\robot-co.046F2A72.Up2Date
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\refint\robot-controller-api.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.xml
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.pdb
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\robot-controller-api.genruntimeconfig.cache
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\obj\Debug\net9.0\ref\robot-controller-api.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\collections\7.1D.postman_collection.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\collections\7.1D.postman_test_run.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\collections\Local.postman_environment.json
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\BCrypt.Net-Next.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\Isopoh.Cryptography.Argon2.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\Isopoh.Cryptography.Blake2b.dll
+C:\Users\danie\OneDrive\Documents\UNI\Full Stack Dev-Backend\6.1P\robot-controller-api\bin\Debug\net9.0\Isopoh.Cryptography.SecureArray.dll

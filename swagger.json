@@ -1,0 +1,345 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Robot Controller API",
+    "description": "New backend service that provides resources for the Moon robot simulator.\n\nContact: s223377562@deakin.edu.au",
+    "contact": {
+      "name": "Daniel Mattioli",
+      "url": "https://www.deakin.edu.au"
+    }
+  },
+  "paths": {
+    "/api/maps": {
+      "get": {
+        "tags": [
+          "Maps"
+        ],
+        "summary": "Retrieves all maps.",
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved all maps.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Map"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Map"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Map"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/maps/square": {
+      "get": {
+        "tags": [
+          "Maps"
+        ],
+        "summary": "Retrieves maps that are square (equal number of rows and columns).",
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved square maps.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Map"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Map"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Map"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/maps/{id}": {
+      "get": {
+        "tags": [
+          "Maps"
+        ],
+        "summary": "Retrieves a map by its ID.",
+        "operationId": "GetMapById",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "The ID of the map.",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully found the map."
+          },
+          "404": {
+            "description": "No map found with the specified ID."
+          }
+        }
+      }
+    },
+    "/api/maps/{id}/{x}-{y}": {
+      "get": {
+        "tags": [
+          "Maps"
+        ],
+        "summary": "Checks if a given coordinate is valid within the specified map.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "Map ID.",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "x",
+            "in": "path",
+            "description": "X coordinate.",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "y",
+            "in": "path",
+            "description": "Y coordinate.",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Coordinate checked successfully."
+          },
+          "400": {
+            "description": "Invalid coordinate values (negative)."
+          },
+          "404": {
+            "description": "Map with specified ID not found."
+          }
+        }
+      }
+    },
+    "/api/robot-commands": {
+      "get": {
+        "tags": [
+          "RobotCommands"
+        ],
+        "summary": "Retrieves all robot commands.",
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved list of robot commands.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RobotCommand"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RobotCommand"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RobotCommand"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/robot-commands/move": {
+      "get": {
+        "tags": [
+          "RobotCommands"
+        ],
+        "summary": "Retrieves only robot commands that are move commands.",
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved move commands.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RobotCommand"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RobotCommand"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RobotCommand"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/robot-commands/{id}": {
+      "get": {
+        "tags": [
+          "RobotCommands"
+        ],
+        "summary": "Retrieves a specific robot command by ID.",
+        "operationId": "GetRobotCommand",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "The ID of the robot command.",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully found the robot command."
+          },
+          "404": {
+            "description": "No command found with the specified ID."
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Map": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "columns": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "rows": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "description": {
+            "type": "string",
+            "nullable": true
+          },
+          "createdDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "modifiedDate": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "RobotCommand": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "description": {
+            "type": "string",
+            "nullable": true
+          },
+          "isMoveCommand": {
+            "type": "boolean"
+          },
+          "createdDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "modifiedDate": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

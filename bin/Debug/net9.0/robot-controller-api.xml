@@ -1,0 +1,193 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>robot-controller-api</name>
+    </assembly>
+    <members>
+        <member name="M:RobotControllerAPI.Controllers.MapsController.GetAllMaps">
+            <summary>
+            Retrieves all maps.
+            </summary>
+            <returns>A list of all maps.</returns>
+            <response code="200">Successfully retrieved all maps.</response>
+        </member>
+        <member name="M:RobotControllerAPI.Controllers.MapsController.GetSquareMaps">
+            <summary>
+            Retrieves maps that are square (equal number of rows and columns).
+            </summary>
+            <returns>A list of square maps.</returns>
+            <response code="200">Successfully retrieved square maps.</response>
+        </member>
+        <member name="M:RobotControllerAPI.Controllers.MapsController.GetMapById(System.Int32)">
+            <summary>
+            Retrieves a map by its ID.
+            </summary>
+            <param name="id">The ID of the map.</param>
+            <returns>The map with the specified ID.</returns>
+            <response code="200">Successfully found the map.</response>
+            <response code="404">No map found with the specified ID.</response>
+        </member>
+        <member name="M:RobotControllerAPI.Controllers.MapsController.CheckCoordinate(System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Checks if a given coordinate is valid within the specified map.
+            </summary>
+            <param name="id">Map ID.</param>
+            <param name="x">X coordinate.</param>
+            <param name="y">Y coordinate.</param>
+            <returns>True if coordinate is on the map, otherwise false.</returns>
+            <response code="200">Coordinate checked successfully.</response>
+            <response code="400">Invalid coordinate values (negative).</response>
+            <response code="404">Map with specified ID not found.</response>
+        </member>
+        <member name="M:RobotControllerAPI.Controllers.MapsController.AddMap(RobotControllerAPI.Models.Map)">
+            <summary>
+            Creates a new map.
+            </summary>
+            <param name="map">The map to create.</param>
+            <returns>The created map.</returns>
+            <response code="201">Successfully created the map.</response>
+            <response code="400">Invalid input.</response>
+        </member>
+        <member name="M:RobotControllerAPI.Controllers.MapsController.UpdateMap(System.Int32,RobotControllerAPI.Models.Map)">
+            <summary>
+            Updates an existing map.
+            </summary>
+            <param name="id">The ID of the map to update.</param>
+            <param name="map">The updated map data.</param>
+            <returns>No content if successful.</returns>
+            <response code="204">Successfully updated the map.</response>
+            <response code="400">Invalid input.</response>
+            <response code="404">No map found with the specified ID.</response>
+        </member>
+        <member name="M:RobotControllerAPI.Controllers.MapsController.DeleteMap(System.Int32)">
+            <summary>
+            Deletes a map.
+            </summary>
+            <param name="id">The ID of the map to delete.</param>
+            <returns>No content if successful.</returns>
+            <response code="204">Successfully deleted the map.</response>
+            <response code="404">No map found with the specified ID.</response>
+        </member>
+        <member name="M:RobotControllerAPI.Controllers.RobotCommandsController.GetAllRobotCommands">
+            <summary>
+            Retrieves all robot commands.
+            </summary>
+            <returns>A list of all robot commands.</returns>
+            <response code="200">Successfully retrieved list of robot commands.</response>
+        </member>
+        <member name="M:RobotControllerAPI.Controllers.RobotCommandsController.GetMoveCommandsOnly">
+            <summary>
+            Retrieves only robot commands that are move commands.
+            </summary>
+            <returns>A filtered list of move commands.</returns>
+            <response code="200">Successfully retrieved move commands.</response>
+        </member>
+        <member name="M:RobotControllerAPI.Controllers.RobotCommandsController.GetRobotCommandById(System.Int32)">
+            <summary>
+            Retrieves a specific robot command by ID.
+            </summary>
+            <param name="id">The ID of the robot command.</param>
+            <returns>The robot command with the specified ID.</returns>
+            <response code="200">Successfully found the robot command.</response>
+            <response code="404">No command found with the specified ID.</response>
+        </member>
+        <member name="M:RobotControllerAPI.Controllers.RobotCommandsController.AddRobotCommand(RobotControllerAPI.Models.RobotCommand)">
+            <summary>
+            Creates a new robot command.
+            </summary>
+            <param name="command">The robot command to create.</param>
+            <returns>The created robot command.</returns>
+            <response code="201">Successfully created the robot command.</response>
+            <response code="400">Invalid input.</response>
+        </member>
+        <member name="M:RobotControllerAPI.Controllers.RobotCommandsController.UpdateRobotCommand(System.Int32,RobotControllerAPI.Models.RobotCommand)">
+            <summary>
+            Updates an existing robot command.
+            </summary>
+            <param name="id">The ID of the robot command to update.</param>
+            <param name="command">The updated robot command data.</param>
+            <returns>No content if successful.</returns>
+            <response code="204">Successfully updated the robot command.</response>
+            <response code="400">Invalid input.</response>
+            <response code="404">No command found with the specified ID.</response>
+        </member>
+        <member name="M:RobotControllerAPI.Controllers.RobotCommandsController.DeleteRobotCommand(System.Int32)">
+            <summary>
+            Deletes a robot command.
+            </summary>
+            <param name="id">The ID of the robot command to delete.</param>
+            <returns>No content if successful.</returns>
+            <response code="204">Successfully deleted the robot command.</response>
+            <response code="404">No command found with the specified ID.</response>
+        </member>
+        <member name="M:UsersController.GetAllUsers">
+            <summary>
+            Retrieves all users.
+            </summary>
+            <returns>A list of all users.</returns>
+            <response code="200">Successfully retrieved all users.</response>
+        </member>
+        <member name="M:UsersController.GetAdminUsers">
+            <summary>
+            Retrieves all admin users.
+            </summary>
+            <returns>A list of all admin users.</returns>
+            <response code="200">Successfully retrieved all admin users.</response>
+        </member>
+        <member name="M:UsersController.GetUserById(System.Int32)">
+            <summary>
+            Retrieves a user by their ID.
+            </summary>
+            <param name="id">The ID of the user.</param>
+            <returns>The user with the specified ID.</returns>
+            <response code="200">Successfully found the user.</response>
+            <response code="404">No user found with the specified ID.</response>
+        </member>
+        <member name="M:UsersController.AddUser(UserModel)">
+            <summary>
+            Creates a new user. (Admin only)
+            </summary>
+            <param name="user">The user to create.</param>
+            <returns>The created user.</returns>
+            <response code="201">Successfully created the user.</response>
+            <response code="400">Invalid input.</response>
+        </member>
+        <member name="M:UsersController.UpdateUser(System.Int32,UserModel)">
+            <summary>
+            Updates an existing user by ID. (Admin only)
+            </summary>
+            <param name="id">The ID of the user to update.</param>
+            <param name="user">The updated user data.</param>
+            <returns>No content if successful.</returns>
+            <response code="204">Successfully updated the user.</response>
+            <response code="400">Invalid input.</response>
+            <response code="404">No user found with the specified ID.</response>
+        </member>
+        <member name="M:UsersController.DeleteUser(System.Int32)">
+            <summary>
+            Deletes a user by ID. (Admin only)
+            </summary>
+            <param name="id">The ID of the user to delete.</param>
+            <returns>No content if successful.</returns>
+            <response code="204">Successfully deleted the user.</response>
+            <response code="404">No user found with the specified ID.</response>
+        </member>
+        <member name="M:UsersController.PatchUser(System.Int32,LoginModel)">
+            <summary>
+            Partially updates a user's email and/or password by ID. (Admin only)
+            </summary>
+            <param name="id">The ID of the user to update.</param>
+            <param name="login">The login model containing new email and/or password.</param>
+            <returns>No content if successful.</returns>
+            <response code="204">Successfully updated the user.</response>
+            <response code="404">No user found with the specified ID.</response>
+        </member>
+        <member name="M:UsersController.MoveRobot">
+            <summary>
+            Moves the robot. (User only)
+            </summary>
+            <returns>Confirmation that the robot was moved.</returns>
+            <response code="200">Robot moved successfully.</response>
+        </member>
+    </members>
+</doc>

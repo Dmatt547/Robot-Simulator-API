@@ -1,0 +1,1354 @@
+{
+	"info": {
+		"_postman_id": "e87e4e14-90cd-455b-864c-2e60ce655108",
+		"name": "7.1D",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "43515955",
+		"_collection_link": "https://daniel-4026052.postman.co/workspace/Daniel's-Workspace~f9f96883-8a0c-44f2-880e-a0813a8ebf5f/collection/43515955-e87e4e14-90cd-455b-864c-2e60ce655108?action=share&source=collection_link&creator=43515955"
+	},
+	"item": [
+		{
+			"name": "Get all maps",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"// Test 1: Check that the response status is 200 (OK)\r",
+							"pm.test(\"Status code is 200\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"});\r",
+							"\r",
+							"// Test 2: Check that the response Content-Type header is JSON\r",
+							"pm.test(\"Content-Type contains JSON\", function () {\r",
+							"    pm.expect(pm.response.headers.get(\"Content-Type\")).to.include(\"application/json\");\r",
+							"});\r",
+							"\r",
+							"// Test 3: Ensure the response body is not empty and is valid JSON\r",
+							"pm.test(\"Body is not empty\", function () {\r",
+							"    pm.response.to.have.jsonBody();\r",
+							"});\r",
+							"\r",
+							"// Test 4: Check that the response body is an array\r",
+							"pm.test(\"Response is an array\", function () {\r",
+							"    pm.expect(pm.response.json()).to.be.an(\"array\");\r",
+							"});\r",
+							"\r",
+							"// Test 5: Each map object should have the required fields\r",
+							"pm.test(\"Each map has required fields\", function () {\r",
+							"    const maps = pm.response.json();\r",
+							"    maps.forEach(map => {\r",
+							"        pm.expect(map).to.have.property(\"id\");\r",
+							"        pm.expect(map).to.have.property(\"name\");\r",
+							"        pm.expect(map).to.have.property(\"rows\");\r",
+							"        pm.expect(map).to.have.property(\"columns\");\r",
+							"    });\r",
+							"});\r",
+							"\r",
+							"// Test 6: Ensure each map's name is a non-empty string\r",
+							"pm.test(\"Map names are non-empty strings\", function () {\r",
+							"    const maps = pm.response.json();\r",
+							"    maps.forEach(map => {\r",
+							"        pm.expect(map.name).to.be.a(\"string\").and.not.to.be.empty;\r",
+							"    });\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "adminpass",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "admin@example.com",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5096/api/maps",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5096",
+					"path": [
+						"api",
+						"maps"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get all maps that are square",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"// Test 1: Check if the response status is 200 OK\r",
+							"pm.test(\"Status code is 200\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"});\r",
+							"\r",
+							"// Test 2: Ensure the Content-Type header indicates JSON\r",
+							"pm.test(\"Content-Type includes JSON\", function () {\r",
+							"    pm.expect(pm.response.headers.get(\"Content-Type\")).to.include(\"application/json\");\r",
+							"});\r",
+							"\r",
+							"// Test 3: Make sure the response body is not empty\r",
+							"pm.test(\"Body is not empty\", function () {\r",
+							"    pm.response.to.have.jsonBody();\r",
+							"});\r",
+							"\r",
+							"// Test 4: Confirm the response is an array of maps\r",
+							"pm.test(\"Response is an array\", function () {\r",
+							"    pm.expect(pm.response.json()).to.be.an(\"array\");\r",
+							"});\r",
+							"\r",
+							"// Test 5: Ensure all maps are square (rows == columns)\r",
+							"pm.test(\"All maps are square\", function () {\r",
+							"    const maps = pm.response.json();\r",
+							"    maps.forEach(map => {\r",
+							"        pm.expect(map.rows).to.eql(map.columns);\r",
+							"    });\r",
+							"});\r",
+							"\r",
+							"// Test 6: Check that each map object has all required fields\r",
+							"pm.test(\"Each map has required fields\", function () {\r",
+							"    const maps = pm.response.json();\r",
+							"    maps.forEach(map => {\r",
+							"        pm.expect(map).to.have.property(\"id\");\r",
+							"        pm.expect(map).to.have.property(\"name\");\r",
+							"        pm.expect(map).to.have.property(\"rows\");\r",
+							"        pm.expect(map).to.have.property(\"columns\");\r",
+							"    });\r",
+							"});\r",
+							"\r",
+							"// Test 7: Verify that each map's name is a non-empty string\r",
+							"pm.test(\"Map names are non-empty strings\", function () {\r",
+							"    const maps = pm.response.json();\r",
+							"    maps.forEach(map => {\r",
+							"        pm.expect(map.name).to.be.a(\"string\").and.not.to.be.empty;\r",
+							"    });\r",
+							"});\r",
+							"\r",
+							"// 5. All commands have issquare === true\r",
+							"pm.test(\"All commands have issquare === true\", function () {\r",
+							"    const data = pm.response.json();\r",
+							"    data.forEach(map => {\r",
+							"        pm.expect(map.issquare).to.be.true;\r",
+							"    });\r",
+							"});\r",
+							"\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "adminpass",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "admin@example.com",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5096/api/maps/square",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5096",
+					"path": [
+						"api",
+						"maps",
+						"square"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get all maps with ID",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"// 1. Check that the response status is 200 (OK)\r",
+							"pm.test(\"Status code is 200\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"});\r",
+							"\r",
+							"// 2. Ensure the Content-Type header indicates a JSON response\r",
+							"pm.test(\"Content-Type includes JSON\", function () {\r",
+							"    pm.expect(pm.response.headers.get(\"Content-Type\")).to.include(\"application/json\");\r",
+							"});\r",
+							"\r",
+							"\r",
+							"// 3. Make sure the response body is not empty\r",
+							"pm.test(\"Response body is not empty\", function () {\r",
+							"    const map = pm.response.json();\r",
+							"    pm.expect(map).to.not.be.empty;\r",
+							"});\r",
+							"\r",
+							"// 4. Verify the object includes all required map fields\r",
+							"pm.test(\"Map has required fields\", function () {\r",
+							"    const map = pm.response.json();\r",
+							"    pm.expect(map).to.have.property(\"id\");\r",
+							"    pm.expect(map).to.have.property(\"name\");\r",
+							"    pm.expect(map).to.have.property(\"rows\");\r",
+							"    pm.expect(map).to.have.property(\"columns\");\r",
+							"});\r",
+							"\r",
+							"// 5. Confirm the fields are of the correct data types\r",
+							"pm.test(\"Field types are correct\", function () {\r",
+							"    const map = pm.response.json();\r",
+							"    pm.expect(map.id).to.be.a(\"number\");\r",
+							"    pm.expect(map.name).to.be.a(\"string\");\r",
+							"    pm.expect(map.rows).to.be.a(\"number\");\r",
+							"    pm.expect(map.columns).to.be.a(\"number\");\r",
+							"});\r",
+							"\r",
+							"// 6. Ensure the map name is not an empty string\r",
+							"pm.test(\"Map name is non-empty\", function () {\r",
+							"    const map = pm.response.json();\r",
+							"    pm.expect(map.name).to.not.be.empty;\r",
+							"});\r",
+							"\r",
+							"// 7. Check map command returned is requested id\r",
+							"\r",
+							"pm.test(\"Returned command matches requested ID\", function () {\r",
+							"    const command = pm.response.json();\r",
+							"    const requestedId = parseInt(pm.request.url.path.slice(-1)[0]);\r",
+							"    pm.expect(command.id).to.eql(requestedId);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "adminpass",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "admin@example.com",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5096/api/maps/48",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5096",
+					"path": [
+						"api",
+						"maps",
+						"48"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get all maps with ID and coordinates (returns true or false",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"// 1. Status code is 200\r",
+							"pm.test(\"Status code is 200\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"});\r",
+							"\r",
+							"// 2. Content-Type is JSON\r",
+							"pm.test(\"Content-Type includes JSON\", function () {\r",
+							"    pm.expect(pm.response.headers.get(\"Content-Type\")).to.include(\"application/json\");\r",
+							"});\r",
+							"\r",
+							"// 3. Response is a boolean (true or false)\r",
+							"pm.test(\"Response is a boolean\", function () {\r",
+							"    const result = pm.response.json();\r",
+							"    pm.expect(typeof result).to.eql(\"boolean\");\r",
+							"});\r",
+							"\r",
+							"// 4. Response is true (if you're using a valid coordinate in test)\r",
+							"pm.test(\"Response is TRUE for valid coordinate\", function () {\r",
+							"    const result = pm.response.json();\r",
+							"    pm.expect(result).to.eql(true);\r",
+							"});\r",
+							"\r",
+							"// 5. Response is not null/undefined\r",
+							"pm.test(\"Response is defined\", function () {\r",
+							"    const result = pm.response.json();\r",
+							"    pm.expect(result).to.not.be.undefined;\r",
+							"    pm.expect(result).to.not.be.null;\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "adminpass",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "admin@example.com",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5096/api/maps/48/2-3",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5096",
+					"path": [
+						"api",
+						"maps",
+						"48",
+						"2-3"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Add a new map",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"// 1. Status code is 201 (Created)\r",
+							"pm.test(\"Status code is 201\", function () {\r",
+							"    pm.response.to.have.status(201);\r",
+							"});\r",
+							"\r",
+							"\r",
+							"// 2. Response is a valid non-empty JSON object\r",
+							"pm.test(\"Response is a JSON object\", function () {\r",
+							"    const map = pm.response.json();\r",
+							"    pm.expect(map).to.be.an(\"object\");\r",
+							"    pm.expect(map).to.not.be.empty;\r",
+							"});\r",
+							"\r",
+							"// 3. Response contains all required fields\r",
+							"pm.test(\"Map object contains all expected fields\", function () {\r",
+							"    const map = pm.response.json();\r",
+							"    pm.expect(map).to.have.property(\"id\");\r",
+							"    pm.expect(map).to.have.property(\"name\");\r",
+							"    pm.expect(map).to.have.property(\"columns\");\r",
+							"    pm.expect(map).to.have.property(\"rows\");\r",
+							"    pm.expect(map).to.have.property(\"description\");\r",
+							"    pm.expect(map).to.have.property(\"issquare\");\r",
+							"});\r",
+							"\r",
+							"// 4. Field types are valid\r",
+							"pm.test(\"Field types are correct\", function () {\r",
+							"    const map = pm.response.json();\r",
+							"    pm.expect(map.id).to.be.a(\"number\");\r",
+							"    pm.expect(map.name).to.be.a(\"string\");\r",
+							"    pm.expect(map.columns).to.be.a(\"number\");\r",
+							"    pm.expect(map.rows).to.be.a(\"number\");\r",
+							"    pm.expect(map.description).to.be.a(\"string\");\r",
+							"    pm.expect(map.issquare).to.be.a(\"boolean\");\r",
+							"});\r",
+							"\r",
+							"// 5. Test that ID is auto-generated and not zero\r",
+							"pm.test(\"ID is auto-generated and not zero\", function () {\r",
+							"    const command = pm.response.json();\r",
+							"    pm.expect(command.id).to.be.a(\"number\");\r",
+							"    pm.expect(command.id).to.be.above(0);\r",
+							"});\r",
+							"\r",
+							"// 6. Confirm createdDate and modifiedDate fields exist\r",
+							"pm.test(\"Response includes createdDate and modifiedDate\", function () {\r",
+							"    const map = pm.response.json();\r",
+							"    pm.expect(map).to.have.property(\"createdDate\");\r",
+							"    pm.expect(map).to.have.property(\"modifiedDate\");\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "adminpass",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "admin@example.com",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"id\": 0,\r\n  \"columns\": 4,\r\n  \"rows\": 4,\r\n  \"name\": \"New map A\",\r\n  \"description\": \"New Map description\",\r\n  \"issquare\": true\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5096/api/maps",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5096",
+					"path": [
+						"api",
+						"maps"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update a map",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"// Ensure response status is 200 and content type is JSON\r",
+							"pm.test(\"Status is 200 and Content-Type is JSON\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"    pm.expect(pm.response.headers.get(\"Content-Type\")).to.include(\"application/json\");\r",
+							"});\r",
+							"\r",
+							"// Confirm the response contains all expected map fields\r",
+							"pm.test(\"Response contains expected map fields\", function () {\r",
+							"    const map = pm.response.json();\r",
+							"    pm.expect(map).to.have.property(\"id\");\r",
+							"    pm.expect(map).to.have.property(\"name\");\r",
+							"    pm.expect(map).to.have.property(\"description\");\r",
+							"    pm.expect(map).to.have.property(\"columns\");\r",
+							"    pm.expect(map).to.have.property(\"rows\");\r",
+							"    pm.expect(map).to.have.property(\"issquare\");\r",
+							"});\r",
+							"\r",
+							"// Validate that all map fields are of the correct data types\r",
+							"pm.test(\"Response field types are correct\", function () {\r",
+							"    const map = pm.response.json();\r",
+							"    pm.expect(map.id).to.be.a(\"number\");\r",
+							"    pm.expect(map.name).to.be.a(\"string\");\r",
+							"    pm.expect(map.description).to.be.a(\"string\");\r",
+							"    pm.expect(map.columns).to.be.a(\"number\");\r",
+							"    pm.expect(map.rows).to.be.a(\"number\");\r",
+							"    pm.expect(map.issquare).to.be.a(\"boolean\");\r",
+							"});\r",
+							"\r",
+							"// Confirm createdDate and modifiedDate fields exist\r",
+							"pm.test(\"Response includes createdDate and modifiedDate\", function () {\r",
+							"    const map = pm.response.json();\r",
+							"    pm.expect(map).to.have.property(\"createdDate\");\r",
+							"    pm.expect(map).to.have.property(\"modifiedDate\");\r",
+							"});\r",
+							"\r",
+							"// Ensure name and description are not empty\r",
+							"pm.test(\"Name and description are not empty\", function () {\r",
+							"    const map = pm.response.json();\r",
+							"    pm.expect(map.name).to.be.a(\"string\").and.not.to.be.empty;\r",
+							"    pm.expect(map.description).to.be.a(\"string\").and.not.to.be.empty;\r",
+							"});\r",
+							"\r",
+							"// issquare is true only if rows === columns\r",
+							"pm.test(\"issquare is logically consistent with dimensions\", function () {\r",
+							"    const map = pm.response.json();\r",
+							"    const isActuallySquare = map.rows === map.columns;\r",
+							"    pm.expect(map.issquare).to.eql(isActuallySquare);\r",
+							"});\r",
+							"\r",
+							"// createdDate must be before or equal to modifiedDate\r",
+							"pm.test(\"createdDate is before or equal to modifiedDate\", function () {\r",
+							"    const map = pm.response.json();\r",
+							"    const created = new Date(map.createdDate);\r",
+							"    const modified = new Date(map.modifiedDate);\r",
+							"    pm.expect(created.getTime()).to.be.at.most(modified.getTime());\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "adminpass",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "admin@example.com",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"id\": 48,\r\n  \"name\": \"Updated Map A\",\r\n  \"description\": \"Updated map for testing purposes.\",\r\n  \"columns\": 15,\r\n  \"rows\": 15,\r\n  \"issquare\": true,\r\n  \"createddate\": \"2025-05-05T12:00:00\",\r\n  \"modifieddate\": \"2025-05-06T12:00:00\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5096/api/maps/48",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5096",
+					"path": [
+						"api",
+						"maps",
+						"48"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete a map",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"// Test 1: Check if the response status is 200 OK\r",
+							"pm.test(\"Status code is 200\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"});\r",
+							"\r",
+							"// Test 2: Ensure the response Content-Type is JSON\r",
+							"pm.test(\"Response has JSON Content-Type\", function () {\r",
+							"    const contentType = pm.response.headers.get(\"Content-Type\");\r",
+							"    pm.expect(contentType).to.include(\"application/json\");\r",
+							"});\r",
+							"\r",
+							"// Test 3: Confirm the response contains the 'deletedId' field\r",
+							"pm.test(\"Response contains 'deletedId' field\", function () {\r",
+							"    const jsonData = pm.response.json();\r",
+							"    pm.expect(jsonData).to.have.property(\"deletedId\");\r",
+							"});\r",
+							"\r",
+							"// Test 4: Check that 'deletedId' is a number\r",
+							"pm.test(\"'deletedId' is a number\", function () {\r",
+							"    const jsonData = pm.response.json();\r",
+							"    pm.expect(jsonData.deletedId).to.be.a(\"number\");\r",
+							"});\r",
+							"\r",
+							"// Test 5: DeletedId' should be greater than 0\r",
+							"pm.test(\"'deletedId' is greater than 0\", function () {\r",
+							"    const jsonData = pm.response.json();\r",
+							"    pm.expect(jsonData.deletedId).to.be.above(0);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "adminpass",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "admin@example.com",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "graphql",
+					"graphql": {
+						"query": "",
+						"variables": ""
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5096/api/maps/52",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5096",
+					"path": [
+						"api",
+						"maps",
+						"52"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get all robot commands",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"// 1. Status code should be 200 OK\r",
+							"pm.test(\"Status code is 200\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"});\r",
+							"\r",
+							"// 2. Response should have JSON content type\r",
+							"pm.test(\"Response has JSON Content-Type\", function () {\r",
+							"    pm.response.to.have.header(\"Content-Type\");\r",
+							"    pm.expect(pm.response.headers.get(\"Content-Type\")).to.include(\"application/json\");\r",
+							"});\r",
+							"\r",
+							"// 3. Response body should be an array\r",
+							"pm.test(\"Response body is an array\", function () {\r",
+							"    const jsonData = pm.response.json();\r",
+							"    pm.expect(jsonData).to.be.an(\"array\");\r",
+							"});\r",
+							"\r",
+							"// 4. Each item should have expected robot command properties\r",
+							"pm.test(\"Each robot command has expected properties\", function () {\r",
+							"    const jsonData = pm.response.json();\r",
+							"    jsonData.forEach(command => {\r",
+							"        pm.expect(command).to.have.property(\"id\");\r",
+							"        pm.expect(command).to.have.property(\"name\");\r",
+							"        pm.expect(command).to.have.property(\"description\");\r",
+							"        pm.expect(command).to.have.property(\"isMoveCommand\");\r",
+							"    });\r",
+							"});\r",
+							"\r",
+							"// 5. At least one robot command exists\r",
+							"pm.test(\"At least one robot command exists\", function () {\r",
+							"    const jsonData = pm.response.json();\r",
+							"    pm.expect(jsonData.length).to.be.at.least(1);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "adminpass",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "admin@example.com",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"id\": 15,\r\n  \"name\": \"Updated Map A\",\r\n  \"description\": \"Updated map for testing purposes.\",\r\n  \"columns\": 15,\r\n  \"rows\": 15,\r\n  \"createddate\": \"2025-05-05T12:00:00\",\r\n  \"modifieddate\": \"2025-05-06T12:00:00\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5096/api/robot-commands",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5096",
+					"path": [
+						"api",
+						"robot-commands"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get all robot commands where move is true",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"// 1. Check response status\r",
+							"pm.test(\"Status code is 200\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"});\r",
+							"\r",
+							"// 2. Ensure content-type is JSON\r",
+							"pm.test(\"Content-Type is application/json\", function () {\r",
+							"    pm.response.to.have.header(\"Content-Type\");\r",
+							"    pm.expect(pm.response.headers.get(\"Content-Type\")).to.include(\"application/json\");\r",
+							"});\r",
+							"\r",
+							"// 3. Response body is an array\r",
+							"pm.test(\"Response body is an array\", function () {\r",
+							"    const data = pm.response.json();\r",
+							"    pm.expect(data).to.be.an(\"array\");\r",
+							"});\r",
+							"\r",
+							"// 4. Each item has required robot command fields\r",
+							"pm.test(\"Each command has id, name, description, and isMoveCommand\", function () {\r",
+							"    const data = pm.response.json();\r",
+							"    data.forEach(command => {\r",
+							"        pm.expect(command).to.have.property(\"id\");\r",
+							"        pm.expect(command).to.have.property(\"name\");\r",
+							"        pm.expect(command).to.have.property(\"description\");\r",
+							"        pm.expect(command).to.have.property(\"isMoveCommand\");\r",
+							"    });\r",
+							"});\r",
+							"\r",
+							"// 5. All commands have isMoveCommand === true\r",
+							"pm.test(\"All commands have isMoveCommand === true\", function () {\r",
+							"    const data = pm.response.json();\r",
+							"    data.forEach(command => {\r",
+							"        pm.expect(command.isMoveCommand).to.be.true;\r",
+							"    });\r",
+							"});\r",
+							"\r",
+							"// 6. There is at least one result (if expected)\r",
+							"pm.test(\"At least one command returned\", function () {\r",
+							"    const data = pm.response.json();\r",
+							"    pm.expect(data.length).to.be.greaterThan(0);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "adminpass",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "admin@example.com",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"id\": 15,\r\n  \"name\": \"Updated Map A\",\r\n  \"description\": \"Updated map for testing purposes.\",\r\n  \"columns\": 15,\r\n  \"rows\": 15,\r\n  \"createddate\": \"2025-05-05T12:00:00\",\r\n  \"modifieddate\": \"2025-05-06T12:00:00\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5096/api/robot-commands/move",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5096",
+					"path": [
+						"api",
+						"robot-commands",
+						"move"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get robot command with ID",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"// 1. Check status code\r",
+							"pm.test(\"Status code is 200\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"});\r",
+							"\r",
+							"// 2. Check that response is JSON\r",
+							"pm.test(\"Content-Type is application/json\", function () {\r",
+							"    pm.response.to.have.header(\"Content-Type\");\r",
+							"    pm.expect(pm.response.headers.get(\"Content-Type\")).to.include(\"application/json\");\r",
+							"});\r",
+							"\r",
+							"// 3. Check response body is an object\r",
+							"pm.test(\"Response body is an object\", function () {\r",
+							"    const data = pm.response.json();\r",
+							"    pm.expect(data).to.be.an(\"object\");\r",
+							"});\r",
+							"\r",
+							"// 4. Check required fields are present\r",
+							"pm.test(\"Command has id, name, description, isMoveCommand\", function () {\r",
+							"    const command = pm.response.json();\r",
+							"    pm.expect(command).to.have.property(\"id\");\r",
+							"    pm.expect(command).to.have.property(\"name\");\r",
+							"    pm.expect(command).to.have.property(\"description\");\r",
+							"    pm.expect(command).to.have.property(\"isMoveCommand\");\r",
+							"});\r",
+							"\r",
+							"// 5. Check robot command returned is requested id\r",
+							"\r",
+							"pm.test(\"Returned command matches requested ID\", function () {\r",
+							"    const command = pm.response.json();\r",
+							"    const requestedId = parseInt(pm.request.url.path.slice(-1)[0]);\r",
+							"    pm.expect(command.id).to.eql(requestedId);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "adminpass",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "admin@example.com",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"id\": 15,\r\n  \"name\": \"Updated Map A\",\r\n  \"description\": \"Updated map for testing purposes.\",\r\n  \"columns\": 15,\r\n  \"rows\": 15,\r\n  \"createddate\": \"2025-05-05T12:00:00\",\r\n  \"modifieddate\": \"2025-05-06T12:00:00\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5096/api/robot-commands/27",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5096",
+					"path": [
+						"api",
+						"robot-commands",
+						"27"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Add a robot command",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"// 1. Status code is 201 Created\r",
+							"pm.test(\"Status code is 201\", function (){\r",
+							"    pm.response.to.have.status(201);\r",
+							"});\r",
+							"\r",
+							"// 2. Response body is not empty and valid JSON\r",
+							"pm.test(\"Response body is not empty\", function () {\r",
+							"    pm.response.to.have.jsonBody();\r",
+							"    pm.response.to.not.be.null;\r",
+							"    pm.response.to.not.be.undefined;\r",
+							"});\r",
+							"\r",
+							"// 3. Response body contains expected fields\r",
+							"pm.test(\"Response has all expected fields\", function() {\r",
+							"    const command = pm.response.json();\r",
+							"    pm.expect(command).to.have.property(\"id\");\r",
+							"    pm.expect(command).to.have.property(\"name\");\r",
+							"    pm.expect(command).to.have.property(\"description\");\r",
+							"    pm.expect(command).to.have.property(\"isMoveCommand\");\r",
+							"    pm.expect(command).to.have.property(\"createdDate\");\r",
+							"    pm.expect(command).to.have.property(\"modifiedDate\");\r",
+							"});\r",
+							"\r",
+							"// 4. Field types are correct\r",
+							"pm.test(\"Field types are valid\", function() {\r",
+							"    const command = pm.response.json();\r",
+							"    pm.expect(command.id).to.be.a(\"number\");\r",
+							"    pm.expect(command.name).to.be.a(\"string\");\r",
+							"    pm.expect(command.description).to.be.a(\"string\");\r",
+							"    pm.expect(command.isMoveCommand).to.be.a(\"boolean\");\r",
+							"    pm.expect(command.createdDate).to.be.a(\"string\");\r",
+							"    pm.expect(command.modifiedDate).to.be.a(\"string\");\r",
+							"});\r",
+							"\r",
+							"// 5. Test that ID is auto-generated and not zero\r",
+							"pm.test(\"ID is auto-generated and not zero\", function () {\r",
+							"    const command = pm.response.json();\r",
+							"    pm.expect(command.id).to.be.a(\"number\");\r",
+							"    pm.expect(command.id).to.be.above(0);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "adminpass",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "admin@example.com",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"id\": 0,\r\n  \"name\": \"Move in a straight line\",\r\n  \"description\": \"Move the robot forward by 1 meter.\",\r\n  \"isMoveCommand\": true\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5096/api/robot-commands",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5096",
+					"path": [
+						"api",
+						"robot-commands"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update a robot command",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"// 1. Check status code\r",
+							"pm.test(\"Status code is 200\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"});\r",
+							"\r",
+							"// 2. Check response body exists and is a valid JSON\r",
+							"pm.test(\"Response has JSON body\", function () {\r",
+							"    pm.response.to.have.header(\"Content-Type\");\r",
+							"    pm.expect(pm.response.headers.get(\"Content-Type\")).to.include(\"application/json\");\r",
+							"    pm.expect(pm.response.json()).to.be.an(\"object\");\r",
+							"});\r",
+							"\r",
+							"// 3. Check updated fields exist\r",
+							"pm.test(\"Response contains all expected fields\", function () {\r",
+							"    const cmd = pm.response.json();\r",
+							"    pm.expect(cmd).to.have.property(\"id\");\r",
+							"    pm.expect(cmd).to.have.property(\"name\");\r",
+							"    pm.expect(cmd).to.have.property(\"description\");\r",
+							"    pm.expect(cmd).to.have.property(\"isMoveCommand\");\r",
+							"    pm.expect(cmd).to.have.property(\"createdDate\");\r",
+							"    pm.expect(cmd).to.have.property(\"modifiedDate\");\r",
+							"});\r",
+							"\r",
+							"// 4. Check field types\r",
+							"pm.test(\"Field types are correct\", function () {\r",
+							"    const cmd = pm.response.json();\r",
+							"    pm.expect(cmd.id).to.be.a(\"number\");\r",
+							"    pm.expect(cmd.name).to.be.a(\"string\");\r",
+							"    pm.expect(cmd.description).to.be.a(\"string\");\r",
+							"    pm.expect(cmd.isMoveCommand).to.be.a(\"boolean\");\r",
+							"    pm.expect(cmd.createdDate).to.be.a(\"string\");\r",
+							"    pm.expect(cmd.modifiedDate).to.be.a(\"string\");\r",
+							"});\r",
+							"\r",
+							"// 5. Check if returned ID matches requested ID\r",
+							"pm.test(\"Returned ID matches request\", function () {\r",
+							"    const cmd = pm.response.json();\r",
+							"    const idFromUrl = parseInt(pm.request.url.path.slice(-1)[0]);\r",
+							"    pm.expect(cmd.id).to.eql(idFromUrl);\r",
+							"});\r",
+							"\r",
+							"\r",
+							"// 6. Validate logical consistency: createdDate <= modifiedDate\r",
+							"pm.test(\"createdDate is earlier than or equal to modifiedDate\", function () {\r",
+							"    const cmd = pm.response.json();\r",
+							"    const created = new Date(cmd.createdDate);\r",
+							"    const modified = new Date(cmd.modifiedDate);\r",
+							"    pm.expect(created.getTime()).to.be.at.most(modified.getTime());\r",
+							"});\r",
+							"\r",
+							"// Confirm createdDate and modifiedDate fields exist\r",
+							"pm.test(\"Response includes createdDate and modifiedDate\", function () {\r",
+							"    const command = pm.response.json();\r",
+							"    pm.expect(command).to.have.property(\"createdDate\");\r",
+							"    pm.expect(command).to.have.property(\"modifiedDate\");\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "adminpass",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "admin@example.com",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"id\": 27, \r\n  \"name\": \"Turn Left\",\r\n  \"description\": \"Turn the robot left by 90 degrees.\",\r\n  \"isMoveCommand\": true\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5096/api/robot-commands/27",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5096",
+					"path": [
+						"api",
+						"robot-commands",
+						"27"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete a robot command",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"// Test 1: Check if the response status is 200 OK\r",
+							"pm.test(\"Status code is 200\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"});\r",
+							"\r",
+							"// Test 2: Ensure the response Content-Type is JSON\r",
+							"pm.test(\"Response has JSON Content-Type\", function () {\r",
+							"    const contentType = pm.response.headers.get(\"Content-Type\");\r",
+							"    pm.expect(contentType).to.include(\"application/json\");\r",
+							"});\r",
+							"\r",
+							"// Test 3: Confirm the response contains the 'deletedId' field\r",
+							"pm.test(\"Response contains 'deletedId' field\", function () {\r",
+							"    const jsonData = pm.response.json();\r",
+							"    pm.expect(jsonData).to.have.property(\"deletedId\");\r",
+							"});\r",
+							"\r",
+							"// Test 4: Check that 'deletedId' is a number\r",
+							"pm.test(\"'deletedId' is a number\", function () {\r",
+							"    const jsonData = pm.response.json();\r",
+							"    pm.expect(jsonData.deletedId).to.be.a(\"number\");\r",
+							"});\r",
+							"\r",
+							"// Test 5: DeletedId' should be greater than 0\r",
+							"pm.test(\"'deletedId' is greater than 0\", function () {\r",
+							"    const jsonData = pm.response.json();\r",
+							"    pm.expect(jsonData.deletedId).to.be.above(0);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "adminpass",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "admin@example.com",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"id\": 13,  // The ID of the existing robot command to update\r\n  \"name\": \"Turn Left\",\r\n  \"description\": \"Turn the robot left by 90 degrees.\",\r\n  \"isMoveCommand\": true,\r\n  \"createdDate\": \"2025-05-05T12:00:00\",  // Typically unchanged\r\n  \"modifiedDate\": \"2025-05-06T12:00:00\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5096/api/robot-commands/42",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5096",
+					"path": [
+						"api",
+						"robot-commands",
+						"42"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "invalid Map ID (Expected to fail)",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Returns 404 for non-existent ID\", function () {\r",
+							"    pm.response.to.have.status(404);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "adminpass",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "admin@example.com",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5096/api/maps/9999",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5096",
+					"path": [
+						"api",
+						"maps",
+						"9999"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "invalid Robot command ID (Expected to fail)",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"\r",
+							"pm.test(\"Returns 404 for non-existent ID\", function () {\r",
+							"    pm.response.to.have.status(404);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "adminpass",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "admin@example.com",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5096/api/robot-commands/99",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5096",
+					"path": [
+						"api",
+						"robot-commands",
+						"99"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

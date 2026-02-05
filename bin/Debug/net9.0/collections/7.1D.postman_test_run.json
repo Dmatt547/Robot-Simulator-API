@@ -1,0 +1,871 @@
+{
+	"id": "8d0f072f-a233-48dd-b52c-caebc91b2311",
+	"name": "7.1D",
+	"timestamp": "2025-05-25T04:54:36.242Z",
+	"collection_id": "43515955-e87e4e14-90cd-455b-864c-2e60ce655108",
+	"folder_id": 0,
+	"environment_id": "43515955-8c55a114-e618-4ffa-9b93-26237dd838d0",
+	"totalPass": 79,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2025-05-25T04:54:34.213Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "60b51e99-86cc-4839-b17a-112987343b30",
+			"name": "Get all maps",
+			"url": "http://localhost:5096/api/maps",
+			"time": 39,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Content-Type contains JSON": true,
+				"Body is not empty": true,
+				"Response is an array": true,
+				"Each map has required fields": true,
+				"Map names are non-empty strings": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Content-Type contains JSON": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Body is not empty": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response is an array": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Each map has required fields": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Map names are non-empty strings": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				39
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Content-Type contains JSON": true,
+					"Body is not empty": true,
+					"Response is an array": true,
+					"Each map has required fields": true,
+					"Map names are non-empty strings": true
+				}
+			]
+		},
+		{
+			"id": "8131043f-4c5e-46ec-86d6-3734e1ec7e8e",
+			"name": "Get all maps that are square",
+			"url": "http://localhost:5096/api/maps/square",
+			"time": 38,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Content-Type includes JSON": true,
+				"Body is not empty": true,
+				"Response is an array": true,
+				"All maps are square": true,
+				"Each map has required fields": true,
+				"Map names are non-empty strings": true,
+				"All commands have issquare === true": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Content-Type includes JSON": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Body is not empty": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response is an array": {
+					"pass": 1,
+					"fail": 0
+				},
+				"All maps are square": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Each map has required fields": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Map names are non-empty strings": {
+					"pass": 1,
+					"fail": 0
+				},
+				"All commands have issquare === true": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				38
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Content-Type includes JSON": true,
+					"Body is not empty": true,
+					"Response is an array": true,
+					"All maps are square": true,
+					"Each map has required fields": true,
+					"Map names are non-empty strings": true,
+					"All commands have issquare === true": true
+				}
+			]
+		},
+		{
+			"id": "3c7b3858-16b3-472f-9d81-43d0b5ffbc64",
+			"name": "Get all maps with ID",
+			"url": "http://localhost:5096/api/maps/30",
+			"time": 41,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Content-Type includes JSON": true,
+				"Response body is not empty": true,
+				"Map has required fields": true,
+				"Field types are correct": true,
+				"Map name is non-empty": true,
+				"Returned command matches requested ID": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Content-Type includes JSON": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response body is not empty": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Map has required fields": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Field types are correct": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Map name is non-empty": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Returned command matches requested ID": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				41
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Content-Type includes JSON": true,
+					"Response body is not empty": true,
+					"Map has required fields": true,
+					"Field types are correct": true,
+					"Map name is non-empty": true,
+					"Returned command matches requested ID": true
+				}
+			]
+		},
+		{
+			"id": "d3372b64-e07f-4077-a69e-bea055bbe66d",
+			"name": "Get all maps with ID and coordinates (returns true or false",
+			"url": "http://localhost:5096/api/maps/30/2-3",
+			"time": 38,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Content-Type includes JSON": true,
+				"Response is a boolean": true,
+				"Response is TRUE for valid coordinate": true,
+				"Response is defined": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Content-Type includes JSON": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response is a boolean": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response is TRUE for valid coordinate": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response is defined": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				38
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Content-Type includes JSON": true,
+					"Response is a boolean": true,
+					"Response is TRUE for valid coordinate": true,
+					"Response is defined": true
+				}
+			]
+		},
+		{
+			"id": "3ad44217-edfd-45c4-a541-aa7b9be49368",
+			"name": "Add a new map",
+			"url": "http://localhost:5096/api/maps",
+			"time": 38,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Status code is 201": true,
+				"Response is a JSON object": true,
+				"Map object contains all expected fields": true,
+				"Field types are correct": true,
+				"ID is auto-generated and not zero": true,
+				"Response includes createdDate and modifiedDate": true
+			},
+			"testPassFailCounts": {
+				"Status code is 201": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response is a JSON object": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Map object contains all expected fields": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Field types are correct": {
+					"pass": 1,
+					"fail": 0
+				},
+				"ID is auto-generated and not zero": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response includes createdDate and modifiedDate": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				38
+			],
+			"allTests": [
+				{
+					"Status code is 201": true,
+					"Response is a JSON object": true,
+					"Map object contains all expected fields": true,
+					"Field types are correct": true,
+					"ID is auto-generated and not zero": true,
+					"Response includes createdDate and modifiedDate": true
+				}
+			]
+		},
+		{
+			"id": "1a958644-5c14-4564-a1ad-b42b3aeb6d73",
+			"name": "Update a map",
+			"url": "http://localhost:5096/api/maps/30",
+			"time": 37,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status is 200 and Content-Type is JSON": true,
+				"Response contains expected map fields": true,
+				"Response field types are correct": true,
+				"Response includes createdDate and modifiedDate": true,
+				"Name and description are not empty": true,
+				"issquare is logically consistent with dimensions": true,
+				"createdDate is before or equal to modifiedDate": true
+			},
+			"testPassFailCounts": {
+				"Status is 200 and Content-Type is JSON": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response contains expected map fields": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response field types are correct": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response includes createdDate and modifiedDate": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Name and description are not empty": {
+					"pass": 1,
+					"fail": 0
+				},
+				"issquare is logically consistent with dimensions": {
+					"pass": 1,
+					"fail": 0
+				},
+				"createdDate is before or equal to modifiedDate": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				37
+			],
+			"allTests": [
+				{
+					"Status is 200 and Content-Type is JSON": true,
+					"Response contains expected map fields": true,
+					"Response field types are correct": true,
+					"Response includes createdDate and modifiedDate": true,
+					"Name and description are not empty": true,
+					"issquare is logically consistent with dimensions": true,
+					"createdDate is before or equal to modifiedDate": true
+				}
+			]
+		},
+		{
+			"id": "94c5e50b-41c9-4cac-b0fd-465b028f4d46",
+			"name": "Delete a map",
+			"url": "http://localhost:5096/api/maps/45",
+			"time": 38,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response has JSON Content-Type": true,
+				"Response contains 'deletedId' field": true,
+				"'deletedId' is a number": true,
+				"'deletedId' is greater than 0": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response has JSON Content-Type": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response contains 'deletedId' field": {
+					"pass": 1,
+					"fail": 0
+				},
+				"'deletedId' is a number": {
+					"pass": 1,
+					"fail": 0
+				},
+				"'deletedId' is greater than 0": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				38
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response has JSON Content-Type": true,
+					"Response contains 'deletedId' field": true,
+					"'deletedId' is a number": true,
+					"'deletedId' is greater than 0": true
+				}
+			]
+		},
+		{
+			"id": "d038e9f7-ffa7-4713-a35b-d1c23e92b6af",
+			"name": "Get all robot commands",
+			"url": "http://localhost:5096/api/robot-commands",
+			"time": 37,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response has JSON Content-Type": true,
+				"Response body is an array": true,
+				"Each robot command has expected properties": true,
+				"At least one robot command exists": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response has JSON Content-Type": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response body is an array": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Each robot command has expected properties": {
+					"pass": 1,
+					"fail": 0
+				},
+				"At least one robot command exists": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				37
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response has JSON Content-Type": true,
+					"Response body is an array": true,
+					"Each robot command has expected properties": true,
+					"At least one robot command exists": true
+				}
+			]
+		},
+		{
+			"id": "d91ab76a-4ee0-42d7-8eb4-89dd9441e293",
+			"name": "Get all robot commands where move is true",
+			"url": "http://localhost:5096/api/robot-commands/move",
+			"time": 38,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Content-Type is application/json": true,
+				"Response body is an array": true,
+				"Each command has id, name, description, and isMoveCommand": true,
+				"All commands have isMoveCommand === true": true,
+				"At least one command returned": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Content-Type is application/json": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response body is an array": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Each command has id, name, description, and isMoveCommand": {
+					"pass": 1,
+					"fail": 0
+				},
+				"All commands have isMoveCommand === true": {
+					"pass": 1,
+					"fail": 0
+				},
+				"At least one command returned": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				38
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Content-Type is application/json": true,
+					"Response body is an array": true,
+					"Each command has id, name, description, and isMoveCommand": true,
+					"All commands have isMoveCommand === true": true,
+					"At least one command returned": true
+				}
+			]
+		},
+		{
+			"id": "2412fb1d-e49c-4791-8eca-539035bfc409",
+			"name": "Get robot command with ID",
+			"url": "http://localhost:5096/api/robot-commands/27",
+			"time": 38,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Content-Type is application/json": true,
+				"Response body is an object": true,
+				"Command has id, name, description, isMoveCommand": true,
+				"Returned command matches requested ID": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Content-Type is application/json": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response body is an object": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Command has id, name, description, isMoveCommand": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Returned command matches requested ID": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				38
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Content-Type is application/json": true,
+					"Response body is an object": true,
+					"Command has id, name, description, isMoveCommand": true,
+					"Returned command matches requested ID": true
+				}
+			]
+		},
+		{
+			"id": "e5be81db-05e4-43af-bc1b-3c0a578f8dad",
+			"name": "Add a robot command",
+			"url": "http://localhost:5096/api/robot-commands",
+			"time": 38,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Status code is 201": true,
+				"Response body is not empty": true,
+				"Response has all expected fields": true,
+				"Field types are valid": true,
+				"ID is auto-generated and not zero": true
+			},
+			"testPassFailCounts": {
+				"Status code is 201": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response body is not empty": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response has all expected fields": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Field types are valid": {
+					"pass": 1,
+					"fail": 0
+				},
+				"ID is auto-generated and not zero": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				38
+			],
+			"allTests": [
+				{
+					"Status code is 201": true,
+					"Response body is not empty": true,
+					"Response has all expected fields": true,
+					"Field types are valid": true,
+					"ID is auto-generated and not zero": true
+				}
+			]
+		},
+		{
+			"id": "6030ade5-707a-41ed-a32e-903e564efbe1",
+			"name": "Update a robot command",
+			"url": "http://localhost:5096/api/robot-commands/42",
+			"time": 39,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response has JSON body": true,
+				"Response contains all expected fields": true,
+				"Field types are correct": true,
+				"Returned ID matches request": true,
+				"createdDate is earlier than or equal to modifiedDate": true,
+				"Response includes createdDate and modifiedDate": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response has JSON body": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response contains all expected fields": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Field types are correct": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Returned ID matches request": {
+					"pass": 1,
+					"fail": 0
+				},
+				"createdDate is earlier than or equal to modifiedDate": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response includes createdDate and modifiedDate": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				39
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response has JSON body": true,
+					"Response contains all expected fields": true,
+					"Field types are correct": true,
+					"Returned ID matches request": true,
+					"createdDate is earlier than or equal to modifiedDate": true,
+					"Response includes createdDate and modifiedDate": true
+				}
+			]
+		},
+		{
+			"id": "97b432b3-1a1e-4f73-99c7-df14367d8f2a",
+			"name": "Delete a robot command",
+			"url": "http://localhost:5096/api/robot-commands/23",
+			"time": 38,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response has JSON Content-Type": true,
+				"Response contains 'deletedId' field": true,
+				"'deletedId' is a number": true,
+				"'deletedId' is greater than 0": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response has JSON Content-Type": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response contains 'deletedId' field": {
+					"pass": 1,
+					"fail": 0
+				},
+				"'deletedId' is a number": {
+					"pass": 1,
+					"fail": 0
+				},
+				"'deletedId' is greater than 0": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				38
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response has JSON Content-Type": true,
+					"Response contains 'deletedId' field": true,
+					"'deletedId' is a number": true,
+					"'deletedId' is greater than 0": true
+				}
+			]
+		},
+		{
+			"id": "2b9b6bfa-f529-4888-9922-d43fa5431e78",
+			"name": "invalid Map ID (Expected to fail)",
+			"url": "http://localhost:5096/api/maps/9999",
+			"time": 37,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {
+				"Returns 404 for non-existent ID": true
+			},
+			"testPassFailCounts": {
+				"Returns 404 for non-existent ID": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				37
+			],
+			"allTests": [
+				{
+					"Returns 404 for non-existent ID": true
+				}
+			]
+		},
+		{
+			"id": "72edef06-e8b7-41d2-92bf-6ff18b11a594",
+			"name": "invalid Robot command ID (Expected to fail)",
+			"url": "http://localhost:5096/api/robot-commands/99",
+			"time": 37,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {
+				"Returns 404 for non-existent ID": true
+			},
+			"testPassFailCounts": {
+				"Returns 404 for non-existent ID": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				37
+			],
+			"allTests": [
+				{
+					"Returns 404 for non-existent ID": true
+				}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 571,
+	"collection": {
+		"requests": [
+			{
+				"id": "60b51e99-86cc-4839-b17a-112987343b30",
+				"method": "GET"
+			},
+			{
+				"id": "8131043f-4c5e-46ec-86d6-3734e1ec7e8e",
+				"method": "GET"
+			},
+			{
+				"id": "3c7b3858-16b3-472f-9d81-43d0b5ffbc64",
+				"method": "GET"
+			},
+			{
+				"id": "d3372b64-e07f-4077-a69e-bea055bbe66d",
+				"method": "GET"
+			},
+			{
+				"id": "3ad44217-edfd-45c4-a541-aa7b9be49368",
+				"method": "POST"
+			},
+			{
+				"id": "1a958644-5c14-4564-a1ad-b42b3aeb6d73",
+				"method": "PUT"
+			},
+			{
+				"id": "94c5e50b-41c9-4cac-b0fd-465b028f4d46",
+				"method": "DELETE"
+			},
+			{
+				"id": "d038e9f7-ffa7-4713-a35b-d1c23e92b6af",
+				"method": "GET"
+			},
+			{
+				"id": "d91ab76a-4ee0-42d7-8eb4-89dd9441e293",
+				"method": "GET"
+			},
+			{
+				"id": "2412fb1d-e49c-4791-8eca-539035bfc409",
+				"method": "GET"
+			},
+			{
+				"id": "e5be81db-05e4-43af-bc1b-3c0a578f8dad",
+				"method": "POST"
+			},
+			{
+				"id": "6030ade5-707a-41ed-a32e-903e564efbe1",
+				"method": "PUT"
+			},
+			{
+				"id": "97b432b3-1a1e-4f73-99c7-df14367d8f2a",
+				"method": "DELETE"
+			},
+			{
+				"id": "2b9b6bfa-f529-4888-9922-d43fa5431e78",
+				"method": "GET"
+			},
+			{
+				"id": "72edef06-e8b7-41d2-92bf-6ff18b11a594",
+				"method": "GET"
+			}
+		]
+	}
+}

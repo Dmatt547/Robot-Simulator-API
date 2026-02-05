@@ -1,0 +1,26 @@
+
+.swagger-ui .topbar .download-url-wrapper .select-label select {
+    border-color: #EF1C25;
+}
+
+.swagger-ui .info .title small:last-child {
+    background-color: #EF1C25 !important;
+}
+
+/* Hide the entire Swagger link (image + SVG + text) */
+.swagger-ui .topbar-wrapper .link {
+    display: none !important;
+}
+
+/* Recreate Deakin logo in its place */
+.swagger-ui .topbar-wrapper::before {
+    content: "";
+    display: inline-block;
+    background-image: url("/images/deakin-logo.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 50px;
+    width: 180px;
+    margin-left: 20px;
+}
+

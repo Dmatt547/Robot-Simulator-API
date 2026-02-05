@@ -1,0 +1,110 @@
+Users API Test Examples
+======================
+
+Below are example request bodies and instructions for testing all main endpoints in the UsersController. Replace values as needed for your tests.
+
+---
+
+1. POST /users (Create a new user — Admin only)
+------------------------------------------------
+- Method: POST
+- URL: http://localhost:5096/users
+- Body (raw, JSON):
+
+{
+  "email": "newuser@example.com",
+  "firstName": "New",
+  "lastName": "User",
+  "passwordHash": "newuserpassword",
+  "description": "Optional description",
+  "role": "User"
+}
+
+Notes: Use "role": "Admin" for an admin user. The password is sent as plain text in passwordHash (controller hashes it).
+
+---
+
+2. PUT /users/{id} (Update all user properties except password and email)
+-----------------------------------------------------------------------
+- Method: PUT
+- URL: http://localhost:5096/users/{id}
+- Body (raw, JSON):
+
+{
+  "id": 5,
+  "email": "newuser@example.com",
+  "firstName": "UpdatedFirstName",
+  "lastName": "UpdatedLastName",
+  "passwordHash": "shouldBeIgnored",
+  "description": "Updated description",
+  "role": "User",
+  "createdDate": "2025-04-26T23:52:43.708217+10:00",
+  "modifiedDate": "2025-04-26T23:52:43.708217+10:00"
+}
+
+Notes: Use the actual id, createdDate, and modifiedDate from a previous GET.
+
+---
+
+3. PATCH /users/{id} (Update only email and/or password)
+--------------------------------------------------------
+- Method: PATCH
+- URL: http://localhost:5096/users/{id}
+
+Change email only:
+{
+  "email": "updatedemail@example.com"
+}
+
+Change password only:
+{
+  "password": "newpassword"
+}
+
+Change both:
+{
+  "email": "updatedemail@example.com",
+  "password": "newpassword"
+}
+
+---
+
+4. DELETE /users/{id} (Delete a user — Admin only)
+--------------------------------------------------
+- Method: DELETE
+- URL: http://localhost:5096/users/{id}
+- Body: (none)
+
+---
+
+5. GET Endpoints (No body required)
+-----------------------------------
+- GET /users — Get all users
+- GET /users/admin — Get all admin users
+- GET /users/{id} — Get user by ID
+
+---
+
+6. GET /users/move (No body required)
+-------------------------------------
+- Method: GET
+- URL: http://localhost:5096/users/move
+
+---
+
+Summary Table
+-------------
+
+| Endpoint           | Method | Body Example (JSON)         | Notes                        |
+|--------------------|--------|-----------------------------|------------------------------|
+| /users             | POST   | see above                   | Admin only                   |
+| /users/{id}        | PUT    | see above                   | All fields except password/email |
+| /users/{id}        | PATCH  | see above                   | Only email and/or password   |
+| /users/{id}        | DELETE | (none)                      | Admin only                   |
+| /users             | GET    | (none)                      |                              |
+| /users/admin       | GET    | (none)                      |                              |
+| /users/{id}        | GET    | (none)                      |                              |
+| /users/move        | GET    | (none)                      | User or Admin                |
+
+
+</rewritten_file> 
